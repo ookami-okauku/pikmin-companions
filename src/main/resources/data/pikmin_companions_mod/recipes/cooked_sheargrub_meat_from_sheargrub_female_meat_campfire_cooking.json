@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": { "item": "pikmin_companions_mod:sheargrub_female_meat" },
+  "result": "pikmin_companions_mod:cooked_sheargrub_meat",
+  "experience": 0.35,
+  "cookingtime": 600
+}

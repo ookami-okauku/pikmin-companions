@@ -1,0 +1,63 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.fire_geyser",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 4,
+				"visible_bounds_offset": [0, 1, 0]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "base",
+					"parent": "root",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{"origin": [-8, 0, -6], "size": [16, 2, 12], "uv": [0, 0]},
+						{"origin": [-6, 0, -8], "size": [12, 2, 2], "uv": [56, 0]},
+						{"origin": [-6, 0, 6], "size": [12, 2, 2], "uv": [84, 0]}
+					]
+				},
+				{
+					"name": "vent",
+					"parent": "root",
+					"pivot": [0, 2, 0],
+					"cubes": [
+						{"origin": [-6, 2, -6], "size": [12, 4, 3], "uv": [0, 14]},
+						{"origin": [-6, 2, 3], "size": [12, 4, 3], "uv": [30, 14]},
+						{"origin": [-6, 2, -3], "size": [3, 5, 6], "uv": [60, 14]},
+						{"origin": [3, 2, -3], "size": [3, 5, 6], "uv": [78, 14]},
+						{"origin": [-3, 2, -3], "size": [6, 1, 6], "uv": [96, 14]}
+					]
+				},
+				{
+					"name": "flame",
+					"parent": "root",
+					"pivot": [0, 3, 0]
+				},
+				{
+					"name": "flame_core",
+					"parent": "flame",
+					"pivot": [0, 3, 0]
+				},
+				{
+					"name": "flame_left",
+					"parent": "flame",
+					"pivot": [-2, 3, 0]
+				},
+				{
+					"name": "flame_right",
+					"parent": "flame",
+					"pivot": [2, 3, 0]
+				}
+			]
+		}
+	]
+}

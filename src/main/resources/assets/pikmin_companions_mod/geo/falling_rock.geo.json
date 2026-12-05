@@ -1,0 +1,152 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.falling_rock",
+				"texture_width": 128,
+				"texture_height": 256,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3,
+				"visible_bounds_offset": [
+					0,
+					1,
+					0
+				]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [
+						0,
+						16,
+						0
+					]
+				},
+				{
+					"name": "rock",
+					"parent": "root",
+					"pivot": [
+						0,
+						16,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								-13,
+								2,
+								-12
+							],
+							"size": [
+								26,
+								26,
+								24
+							],
+							"uv": [
+								0,
+								0
+							]
+						},
+						{
+							"origin": [
+								-12,
+								3,
+								-14
+							],
+							"size": [
+								22,
+								22,
+								28
+							],
+							"uv": [
+								0,
+								50
+							]
+						},
+						{
+							"origin": [
+								-15,
+								5,
+								-10
+							],
+							"size": [
+								30,
+								19,
+								20
+							],
+							"uv": [
+								0,
+								100
+							]
+						},
+						{
+							"origin": [
+								-10,
+								0,
+								-10
+							],
+							"size": [
+								20,
+								31,
+								20
+							],
+							"uv": [
+								0,
+								139
+							]
+						},
+						{
+							"origin": [
+								6,
+								22,
+								-6
+							],
+							"size": [
+								8,
+								7,
+								9
+							],
+							"uv": [
+								80,
+								139
+							]
+						},
+						{
+							"origin": [
+								-14,
+								8,
+								5
+							],
+							"size": [
+								6,
+								8,
+								7
+							],
+							"uv": [
+								0,
+								190
+							]
+						},
+						{
+							"origin": [
+								-7,
+								1,
+								9
+							],
+							"size": [
+								10,
+								7,
+								6
+							],
+							"uv": [
+								26,
+								190
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

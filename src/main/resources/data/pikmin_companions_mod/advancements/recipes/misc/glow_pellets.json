@@ -1,0 +1,25 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_nectar": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["pikmin_companions_mod:nectar"] }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "pikmin_companions_mod:glow_pellets"
+      }
+    }
+  },
+  "requirements": [
+    ["has_the_recipe", "has_nectar"]
+  ],
+  "rewards": {
+    "recipes": ["pikmin_companions_mod:glow_pellets"]
+  }
+}

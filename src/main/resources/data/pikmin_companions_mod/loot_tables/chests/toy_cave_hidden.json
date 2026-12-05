@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": { "type": "minecraft:uniform", "min": 8, "max": 11 },
+      "entries": [
+        { "type": "minecraft:item", "name": "pikmin_companions_mod:raw_material", "weight": 15, "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 10, "max": 15 } } ] },
+        { "type": "minecraft:item", "name": "pikmin_companions_mod:nectar", "weight": 10, "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 2 } } ] },
+        { "type": "minecraft:item", "name": "pikmin_companions_mod:ultra_spicy_spray_nectar", "weight": 4 },
+        { "type": "minecraft:item", "name": "minecraft:gold_ingot", "weight": 6, "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 2 } } ] },
+        { "type": "minecraft:item", "name": "minecraft:amethyst_shard", "weight": 10, "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 3, "max": 6 } } ] },
+        { "type": "minecraft:item", "name": "minecraft:cake", "weight": 4 },
+        { "type": "minecraft:item", "name": "minecraft:firework_rocket", "weight": 8, "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 4 } } ] },
+        { "type": "minecraft:item", "name": "minecraft:name_tag", "weight": 4 },
+        { "type": "minecraft:item", "name": "minecraft:spyglass", "weight": 3 },
+        { "type": "minecraft:item", "name": "minecraft:golden_apple", "weight": 2 },
+        { "type": "minecraft:item", "name": "minecraft:music_disc_cat", "weight": 3 },
+        { "type": "minecraft:item", "name": "minecraft:music_disc_mellohi", "weight": 3 },
+        { "type": "minecraft:item", "name": "minecraft:diamond", "weight": 1 }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "minecraft:iron_ingot", "weight": 9, "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 5 } } ] },
+        { "type": "minecraft:item", "name": "minecraft:iron_block", "weight": 1 }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "minecraft:coal", "weight": 9, "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 4, "max": 10 } } ] },
+        { "type": "minecraft:item", "name": "minecraft:coal_block", "weight": 1 }
+      ]
+    }
+  ]
+}

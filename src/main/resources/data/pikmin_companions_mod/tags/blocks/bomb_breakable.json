@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:dirt",
+    "minecraft:grass_block",
+    "minecraft:coarse_dirt",
+    "minecraft:podzol",
+    "minecraft:sand",
+    "minecraft:red_sand",
+    "minecraft:gravel",
+    "minecraft:clay",
+    "minecraft:snow_block",
+    "#minecraft:leaves",
+    {
+      "id": "pikmin_companions_mod:bomb_wall",
+      "required": false
+    }
+  ]
+}

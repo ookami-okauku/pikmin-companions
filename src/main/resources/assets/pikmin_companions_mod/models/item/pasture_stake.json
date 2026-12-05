@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/handheld",
+	"textures": {
+		"layer0": "pikmin_companions_mod:item/pasture_stake"
+	}
+}

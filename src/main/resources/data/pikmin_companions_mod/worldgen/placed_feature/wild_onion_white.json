@@ -1,0 +1,14 @@
+{
+  "feature": "pikmin_companions_mod:wild_onion_white",
+  "placement": [
+    {
+      "type": "pikmin_companions_mod:onion_grid",
+      "spacing": 8,
+      "separation": 4,
+      "salt": 30002
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.bulborb_larva",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "body",
+					"parent": "root",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "head",
+					"parent": "body",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{"origin": [-3, 7, -7], "size": [1, 2, 1], "uv": [32, 34]},
+						{"origin": [-3.5, 9, -7.75], "size": [2, 2, 2], "uv": [32, 6]},
+						{"origin": [2, 7, -7], "size": [1, 2, 1], "uv": [36, 34]},
+						{"origin": [1.5, 9, -7.75], "size": [2, 2, 2], "uv": [32, 10]},
+						{"origin": [-4, 0, -8], "size": [8, 7, 3], "uv": [26, 14]}
+					]
+				},
+				{
+					"name": "upper_jaw",
+					"parent": "head",
+					"pivot": [0, 2.5, -8],
+					"cubes": [
+						{"origin": [-2.5, 2.5, -9.5], "size": [5, 2, 1.5], "uv": [1, 39]}
+					]
+				},
+				{
+					"name": "lower_jaw",
+					"parent": "head",
+					"pivot": [0, 2.45, -7.95],
+					"cubes": [
+						{"origin": [-2.5, 1, -9.5], "size": [5, 1.5, 1.5], "uv": [33, 2]}
+					]
+				},
+				{
+					"name": "bone",
+					"parent": "body",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{"origin": [-6, 0, -2], "size": [12, 10, 4], "uv": [0, 0]},
+						{"origin": [-5, 0, -5], "size": [10, 9, 3], "uv": [0, 14]},
+						{"origin": [-5, 0, 2], "size": [10, 9, 3], "uv": [0, 26]},
+						{"origin": [-0.5, 0, 8], "size": [1, 1, 1], "uv": [27, 35]},
+						{"origin": [-4, 0, 5], "size": [8, 7, 3], "uv": [26, 24]}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "pikmin_companions_mod:underground_wild_onion",
+  "config": {
+    "state": {
+      "Name": "pikmin_companions_mod:wild_onion_purple"
+    },
+    "min_y": -60,
+    "max_y": -5,
+    "tries": 16
+  }
+}

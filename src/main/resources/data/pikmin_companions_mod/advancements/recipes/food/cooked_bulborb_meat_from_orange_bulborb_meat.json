@@ -1,0 +1,29 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_orange_bulborb_meat": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["pikmin_companions_mod:orange_bulborb_meat"] }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "pikmin_companions_mod:cooked_bulborb_meat_from_orange_bulborb_meat_smelting"
+      }
+    }
+  },
+  "requirements": [
+    ["has_the_recipe", "has_orange_bulborb_meat"]
+  ],
+  "rewards": {
+    "recipes": [
+      "pikmin_companions_mod:cooked_bulborb_meat_from_orange_bulborb_meat_smelting",
+      "pikmin_companions_mod:cooked_bulborb_meat_from_orange_bulborb_meat_smoking",
+      "pikmin_companions_mod:cooked_bulborb_meat_from_orange_bulborb_meat_campfire_cooking"
+    ]
+  }
+}

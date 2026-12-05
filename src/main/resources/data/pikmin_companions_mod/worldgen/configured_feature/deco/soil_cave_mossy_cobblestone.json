@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "size": 10,
+    "discard_chance_on_air_exposure": 0.0,
+    "targets": [
+      { "target": { "predicate_type": "minecraft:block_match", "block": "minecraft:stone" }, "state": { "Name": "minecraft:mossy_cobblestone" } },
+      { "target": { "predicate_type": "minecraft:block_match", "block": "minecraft:dirt" }, "state": { "Name": "minecraft:mossy_cobblestone" } },
+      { "target": { "predicate_type": "minecraft:block_match", "block": "minecraft:rooted_dirt" }, "state": { "Name": "minecraft:mossy_cobblestone" } },
+      { "target": { "predicate_type": "minecraft:block_match", "block": "minecraft:coarse_dirt" }, "state": { "Name": "minecraft:mossy_cobblestone" } }
+    ]
+  }
+}

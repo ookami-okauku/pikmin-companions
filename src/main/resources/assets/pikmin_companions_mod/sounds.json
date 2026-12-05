@@ -1,0 +1,329 @@
+{
+	"charging_horn": {
+		"sounds": [
+			"pikmin_companions_mod:charging_horn"
+		]
+	},
+	"pikmin_whistle": {
+		"sounds": [
+			"pikmin_companions_mod:pikmin_whistle"
+		]
+	},
+	"pikmin_dismiss": {
+		"sounds": [
+			"pikmin_companions_mod:pikmin_dismiss"
+		]
+	},
+	"homesick_signal": {
+		"sounds": [
+			"pikmin_companions_mod:homesick_signal"
+		]
+	},
+	"red_pikmin_throw": {
+		"sounds": ["pikmin_companions_mod:red_pikmin_throw"]
+	},
+	"blue_pikmin_throw": {
+		"sounds": ["pikmin_companions_mod:blue_pikmin_throw"]
+	},
+	"yellow_pikmin_throw": {
+		"sounds": ["pikmin_companions_mod:yellow_pikmin_throw"]
+	},
+	"rock_pikmin_throw": {
+		"sounds": ["pikmin_companions_mod:rock_pikmin_throw"]
+	},
+	"ice_pikmin_throw": {
+		"sounds": ["pikmin_companions_mod:ice_pikmin_throw"]
+	},
+	"white_pikmin_throw": {
+		"sounds": ["pikmin_companions_mod:white_pikmin_throw"]
+	},
+	"purple_pikmin_throw": {
+		"sounds": ["pikmin_companions_mod:purple_pikmin_throw"]
+	},
+	"purple_shock_hit": {
+		"sounds": ["pikmin_companions_mod:purple_shock_hit"]
+	},
+	"purple_shock_ground": {
+		"sounds": ["pikmin_companions_mod:purple_shock_ground"]
+	},
+	"idlers_alert": {
+		"sounds": ["pikmin_companions_mod:idlers_alert"]
+	},
+	"wing_pikmin_throw": {
+		"sounds": ["pikmin_companions_mod:wing_pikmin_throw"]
+	},
+	"glow_pikmin_throw": {
+		"sounds": ["pikmin_companions_mod:glow_pikmin_throw"]
+	},
+	"nectar_use": {
+		"sounds": ["pikmin_companions_mod:nectar_use"]
+	},
+	"red_pikmin_call": {
+		"sounds": ["pikmin_companions_mod:red_pikmin_call"]
+	},
+	"blue_pikmin_call": {
+		"sounds": ["pikmin_companions_mod:blue_pikmin_call"]
+	},
+	"yellow_pikmin_call": {
+		"sounds": ["pikmin_companions_mod:yellow_pikmin_call"]
+	},
+	"white_pikmin_call": {
+		"sounds": ["pikmin_companions_mod:white_pikmin_call"]
+	},
+	"ice_pikmin_call": {
+		"sounds": ["pikmin_companions_mod:ice_pikmin_call"]
+	},
+	"rock_pikmin_call": {
+		"sounds": ["pikmin_companions_mod:rock_pikmin_call"]
+	},
+	"purple_pikmin_call": {
+		"sounds": ["pikmin_companions_mod:purple_pikmin_call"]
+	},
+	"wing_pikmin_call": {
+		"sounds": ["pikmin_companions_mod:wing_pikmin_call"]
+	},
+	"glow_pikmin_call": {
+		"sounds": ["pikmin_companions_mod:glow_pikmin_call"]
+	},
+	"pellet_posy_bloom": {
+		"sounds": ["pikmin_companions_mod:pellet_posy_bloom"]
+	},
+	"onion_discovery": {
+		"sounds": ["pikmin_companions_mod:onion_discovery_bright"]
+	},
+	"upgrade_pikmin": {
+		"sounds": ["pikmin_companions_mod:upgrade_pikmin"]
+	},
+	"ultra_spicy_nectar_use": {
+		"sounds": ["pikmin_companions_mod:ultra_spicy_nectar_use"]
+	},
+	"red_pikmin_charge": {
+		"sounds": ["pikmin_companions_mod:red_pikmin_charge"]
+	},
+	"blue_pikmin_charge": {
+		"sounds": ["pikmin_companions_mod:blue_pikmin_charge"]
+	},
+	"yellow_pikmin_charge": {
+		"sounds": ["pikmin_companions_mod:yellow_pikmin_charge"]
+	},
+	"rock_pikmin_charge": {
+		"sounds": ["pikmin_companions_mod:rock_pikmin_charge"]
+	},
+	"ice_pikmin_charge": {
+		"sounds": ["pikmin_companions_mod:ice_pikmin_charge"]
+	},
+	"white_pikmin_charge": {
+		"sounds": ["pikmin_companions_mod:white_pikmin_charge"]
+	},
+	"purple_pikmin_charge": {
+		"sounds": ["pikmin_companions_mod:purple_pikmin_charge"]
+	},
+	"glow_pikmin_charge": {
+		"sounds": ["pikmin_companions_mod:glow_pikmin_charge"]
+	},
+	"wing_pikmin_charge": {
+		"sounds": ["pikmin_companions_mod:wing_pikmin_charge"]
+	},
+	"red_pikmin_damage": {
+		"sounds": ["pikmin_companions_mod:red_pikmin_damage"]
+	},
+	"blue_pikmin_damage": {
+		"sounds": ["pikmin_companions_mod:blue_pikmin_damage"]
+	},
+	"yellow_pikmin_damage": {
+		"sounds": ["pikmin_companions_mod:yellow_pikmin_damage"]
+	},
+	"purple_pikmin_damage": {
+		"sounds": ["pikmin_companions_mod:purple_pikmin_damage"]
+	},
+	"white_pikmin_damage": {
+		"sounds": ["pikmin_companions_mod:white_pikmin_damage"]
+	},
+	"rock_pikmin_damage": {
+		"sounds": ["pikmin_companions_mod:rock_pikmin_damage"]
+	},
+	"wing_pikmin_damage": {
+		"sounds": ["pikmin_companions_mod:wing_pikmin_damage"]
+	},
+	"ice_pikmin_damage": {
+		"sounds": ["pikmin_companions_mod:ice_pikmin_damage"]
+	},
+	"glow_pikmin_damage": {
+		"sounds": ["pikmin_companions_mod:glow_pikmin_damage"]
+	},
+	"red_pikmin_death": {
+		"sounds": ["pikmin_companions_mod:red_pikmin_death"]
+	},
+	"blue_pikmin_death": {
+		"sounds": ["pikmin_companions_mod:blue_pikmin_death"]
+	},
+	"yellow_pikmin_death": {
+		"sounds": ["pikmin_companions_mod:yellow_pikmin_death"]
+	},
+	"rock_pikmin_death": {
+		"sounds": ["pikmin_companions_mod:rock_pikmin_death"]
+	},
+	"white_pikmin_death": {
+		"sounds": ["pikmin_companions_mod:white_pikmin_death"]
+	},
+	"purple_pikmin_death": {
+		"sounds": ["pikmin_companions_mod:purple_pikmin_death"]
+	},
+	"ice_pikmin_death": {
+		"sounds": ["pikmin_companions_mod:ice_pikmin_death"]
+	},
+	"wing_pikmin_death": {
+		"sounds": ["pikmin_companions_mod:wing_pikmin_death"]
+	},
+	"glow_pikmin_death": {
+		"sounds": ["pikmin_companions_mod:glow_pikmin_death"]
+	},
+	"red_pikmin_panic": {
+		"sounds": ["pikmin_companions_mod:red_pikmin_panic"]
+	},
+	"blue_pikmin_panic": {
+		"sounds": ["pikmin_companions_mod:blue_pikmin_panic"]
+	},
+	"yellow_pikmin_panic": {
+		"sounds": ["pikmin_companions_mod:yellow_pikmin_panic"]
+	},
+	"rock_pikmin_panic": {
+		"sounds": ["pikmin_companions_mod:rock_pikmin_panic"]
+	},
+	"white_pikmin_panic": {
+		"sounds": ["pikmin_companions_mod:white_pikmin_panic"]
+	},
+	"purple_pikmin_panic": {
+		"sounds": ["pikmin_companions_mod:purple_pikmin_panic"]
+	},
+	"ice_pikmin_panic": {
+		"sounds": ["pikmin_companions_mod:ice_pikmin_panic"]
+	},
+	"wing_pikmin_panic": {
+		"sounds": ["pikmin_companions_mod:wing_pikmin_panic"]
+	},
+	"bulborb_snore": { "sounds": [ { "name": "pikmin_companions_mod:bulborb/snore", "stream": true } ] },
+	"bulborb_sleepy": { "sounds": [ "pikmin_companions_mod:bulborb/sleepy" ] },
+	"bulborb_wake": { "sounds": [ "pikmin_companions_mod:bulborb/wake" ] },
+	"bulborb_attack": { "sounds": [ "pikmin_companions_mod:bulborb/attack" ] },
+	"bulborb_hit": { "sounds": [ "pikmin_companions_mod:bulborb/hit" ] },
+	"bulborb_miss": { "sounds": [ "pikmin_companions_mod:bulborb/miss" ] },
+	"bulborb_shake": { "sounds": [ "pikmin_companions_mod:bulborb/shake" ] },
+	"bulborb_step": { "sounds": [
+		"pikmin_companions_mod:bulborb/step1",
+		"pikmin_companions_mod:bulborb/step2",
+		"pikmin_companions_mod:bulborb/step3",
+		"pikmin_companions_mod:bulborb/step4"
+	] },
+	"bulborb_death": { "sounds": [ "pikmin_companions_mod:bulborb/death" ] },
+	"pikmin_multiply": {
+		"sounds": [
+			{ "name": "pikmin_companions_mod:pikmin_multiply" }
+		]
+	},
+	"sheargrub_emerge": { "sounds": [ "pikmin_companions_mod:sheargrub/emerge" ] },
+	"sheargrub_burrow": { "sounds": [ "pikmin_companions_mod:sheargrub/burrow" ] },
+	"sheargrub_bite": { "sounds": [ "pikmin_companions_mod:sheargrub/bite" ] },
+	"sheargrub_eat": { "sounds": [ "pikmin_companions_mod:sheargrub/eat" ] },
+	"sheargrub_hurt": { "sounds": [ "pikmin_companions_mod:sheargrub/hurt" ] },
+	"sheargrub_death": { "sounds": [ "pikmin_companions_mod:sheargrub/death" ] },
+	"sheargrub_step": { "sounds": [
+		"pikmin_companions_mod:sheargrub/step1",
+		"pikmin_companions_mod:sheargrub/step2",
+		"pikmin_companions_mod:sheargrub/step3"
+	] },
+	"oatchi_bark": { "sounds": [
+		"pikmin_companions_mod:oatchi/bark1",
+		"pikmin_companions_mod:oatchi/bark2"
+	] },
+	"oatchi_bite": { "sounds": [ "pikmin_companions_mod:oatchi/bite" ] },
+	"oatchi_rush": { "sounds": [ "pikmin_companions_mod:oatchi/rush" ] },
+	"oatchi_rebound": { "sounds": [ "pikmin_companions_mod:oatchi/rebound" ] },
+	"oatchi_hurt": { "sounds": [ "pikmin_companions_mod:oatchi/hurt" ] },
+	"oatchi_death": { "sounds": [ "pikmin_companions_mod:oatchi/death" ] },
+	"oatchi_pant": { "sounds": [ "pikmin_companions_mod:oatchi/pant" ] },
+	"oatchi_impact": { "sounds": [ "pikmin_companions_mod:oatchi/impact" ] },
+	"oatchi_step": { "sounds": [
+		"pikmin_companions_mod:oatchi/step1",
+		"pikmin_companions_mod:oatchi/step2",
+		"pikmin_companions_mod:oatchi/step3"
+	] },
+	"empress_snore": { "sounds": [ { "name": "pikmin_companions_mod:empress/snore", "stream": true } ] },
+	"empress_wake": { "sounds": [ "pikmin_companions_mod:empress/wake" ] },
+	"empress_shake": { "sounds": [ "pikmin_companions_mod:empress/shake" ] },
+	"empress_roll_start": { "sounds": [ "pikmin_companions_mod:empress/roll_start" ] },
+	"bulborb_larva_crawl": { "sounds": [
+		"pikmin_companions_mod:bulborb_larva/crawl1",
+		"pikmin_companions_mod:bulborb_larva/crawl2",
+		"pikmin_companions_mod:bulborb_larva/crawl3"
+	] },
+	"bulborb_larva_bite": { "sounds": [ "pikmin_companions_mod:bulborb_larva/bite" ] },
+	"bulborb_larva_eat": { "sounds": [ "pikmin_companions_mod:bulborb_larva/eat" ] },
+	"empress_hurt": { "sounds": [ "pikmin_companions_mod:empress/hurt1", "pikmin_companions_mod:empress/hurt2" ] },
+	"empress_death": { "sounds": [ "pikmin_companions_mod:empress/death" ] },
+	"empress_roll": { "sounds": [ "pikmin_companions_mod:empress/roll1", "pikmin_companions_mod:empress/roll2" ] },
+	"empress_wall_hit": { "sounds": [ "pikmin_companions_mod:empress/wall_hit" ] },
+	"empress_lay_larva": { "sounds": [ "pikmin_companions_mod:empress/lay_larva" ] },
+	"treasure_gauge_beep": { "sounds": [ "pikmin_companions_mod:treasure_gauge/beep" ] },
+	"breakable_wall_deny": { "sounds": [ "pikmin_companions_mod:breakable_wall/deny" ] },
+	"breakable_wall_zap": { "sounds": [ "pikmin_companions_mod:breakable_wall/zap" ] },
+	"poison_vent_hiss": { "sounds": [ "pikmin_companions_mod:hazard_vent/poison_hiss" ] },
+	"rock_pikmin_headbutt": { "sounds": [ "pikmin_companions_mod:rock_pikmin/headbutt1", "pikmin_companions_mod:rock_pikmin/headbutt2" ] },
+	"man_at_legs_shot": { "sounds": [ "pikmin_companions_mod:man_at_legs/shot1", "pikmin_companions_mod:man_at_legs/shot2" ] },
+	"man_at_legs_explode": { "sounds": [ "pikmin_companions_mod:man_at_legs/explode" ] },
+	"man_at_legs_step": { "sounds": [ "pikmin_companions_mod:man_at_legs/step" ] },
+	"man_at_legs_step_far": { "sounds": [ "pikmin_companions_mod:man_at_legs/step_far" ] },
+	"man_at_legs_wake": { "sounds": [ "pikmin_companions_mod:man_at_legs/wake" ] },
+	"man_at_legs_open": { "sounds": [ "pikmin_companions_mod:man_at_legs/open" ] },
+	"man_at_legs_close": { "sounds": [ "pikmin_companions_mod:man_at_legs/close" ] },
+	"man_at_legs_hurt": { "sounds": [ "pikmin_companions_mod:man_at_legs/hurt1", "pikmin_companions_mod:man_at_legs/hurt2" ] },
+	"groovy_long_legs_step": {
+		"sounds": ["pikmin_companions_mod:groovy_long_legs/step1", "pikmin_companions_mod:groovy_long_legs/step2"]
+	},
+	"groovy_long_legs_stomp": {
+		"sounds": ["pikmin_companions_mod:groovy_long_legs/stomp"]
+	},
+	"groovy_long_legs_stomp_big": {
+		"sounds": ["pikmin_companions_mod:groovy_long_legs/stomp_big"]
+	},
+	"groovy_long_legs_spray": {
+		"sounds": ["pikmin_companions_mod:groovy_long_legs/spray"]
+	},
+	"groovy_long_legs_wake": {
+		"sounds": ["pikmin_companions_mod:groovy_long_legs/wake"]
+	},
+	"groovy_long_legs_hurt": {
+		"sounds": ["pikmin_companions_mod:groovy_long_legs/hurt1", "pikmin_companions_mod:groovy_long_legs/hurt2"]
+	},
+	"groovy_long_legs_explode": {
+		"sounds": ["pikmin_companions_mod:groovy_long_legs/explode"]
+	},
+	"groovy_long_legs_vanish": {
+		"sounds": ["pikmin_companions_mod:groovy_long_legs/vanish"]
+	},
+	"groovy_long_legs_music_sleep": {
+		"sounds": [{"name": "pikmin_companions_mod:groovy_long_legs/music_sleep", "stream": true, "attenuation_distance": 48}]
+	},
+	"groovy_long_legs_music_blue": {
+		"sounds": [{"name": "pikmin_companions_mod:groovy_long_legs/music_blue", "stream": true, "attenuation_distance": 48}]
+	},
+	"groovy_long_legs_music_yellow": {
+		"sounds": [{"name": "pikmin_companions_mod:groovy_long_legs/music_yellow", "stream": true, "attenuation_distance": 48}]
+	},
+	"groovy_long_legs_music_red": {
+		"sounds": [{"name": "pikmin_companions_mod:groovy_long_legs/music_red", "stream": true, "attenuation_distance": 48}]
+	},
+	"groovy_long_legs_airhorn": {
+		"sounds": ["pikmin_companions_mod:groovy_long_legs/airhorn"]
+	},
+	"pikmin_sprout_pluck": { "sounds": [ "pikmin_companions_mod:pikmin_sprout/pluck" ] },
+	"yellow_wollyhop_croak": { "sounds": [ "pikmin_companions_mod:yellow_wollyhop/croak1", "pikmin_companions_mod:yellow_wollyhop/croak2", "pikmin_companions_mod:yellow_wollyhop/croak3" ] },
+	"yellow_wollyhop_hop": { "sounds": [ "pikmin_companions_mod:yellow_wollyhop/hop1", "pikmin_companions_mod:yellow_wollyhop/hop2" ] },
+	"yellow_wollyhop_puff": { "sounds": [ "pikmin_companions_mod:yellow_wollyhop/puff" ] },
+	"yellow_wollyhop_deflate": { "sounds": [ "pikmin_companions_mod:yellow_wollyhop/deflate" ] },
+	"yellow_wollyhop_land": { "sounds": [ "pikmin_companions_mod:yellow_wollyhop/land" ] },
+	"yellow_wollyhop_struggle": { "sounds": [ "pikmin_companions_mod:yellow_wollyhop/struggle" ] },
+	"yellow_wollyhop_shake": { "sounds": [ "pikmin_companions_mod:yellow_wollyhop/shake" ] },
+	"yellow_wollyhop_hurt": { "sounds": [ "pikmin_companions_mod:yellow_wollyhop/hurt1", "pikmin_companions_mod:yellow_wollyhop/hurt2" ] },
+	"yellow_wollyhop_death": { "sounds": [ "pikmin_companions_mod:yellow_wollyhop/death" ] }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "size": 12,
+    "discard_chance_on_air_exposure": 0.0,
+    "targets": [
+      { "target": { "predicate_type": "minecraft:block_match", "block": "minecraft:basalt" }, "state": { "Name": "minecraft:magma_block" } },
+      { "target": { "predicate_type": "minecraft:block_match", "block": "minecraft:blackstone" }, "state": { "Name": "minecraft:magma_block" } },
+      { "target": { "predicate_type": "minecraft:block_match", "block": "minecraft:netherrack" }, "state": { "Name": "minecraft:magma_block" } }
+    ]
+  }
+}

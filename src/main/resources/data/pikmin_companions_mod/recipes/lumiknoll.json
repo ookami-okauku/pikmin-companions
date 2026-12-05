@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"DDD",
+		"DPD",
+		"DDD"
+	],
+	"key": {
+		"D": { "item": "minecraft:dirt" },
+		"P": { "item": "pikmin_companions_mod:glow_pellets" }
+	},
+	"result": { "item": "pikmin_companions_mod:lumiknoll", "count": 1 }
+}

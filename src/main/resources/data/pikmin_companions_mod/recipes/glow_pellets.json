@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "aaa"
+  ],
+  "key": {
+    "a": { "item": "minecraft:glowstone_dust" },
+    "b": { "item": "pikmin_companions_mod:nectar" },
+    "c": { "item": "minecraft:glow_berries" }
+  },
+  "result": {
+    "item": "pikmin_companions_mod:glow_pellets",
+    "count": 1
+  }
+}

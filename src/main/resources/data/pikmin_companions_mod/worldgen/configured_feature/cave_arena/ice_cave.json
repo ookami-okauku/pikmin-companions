@@ -1,0 +1,6 @@
+{
+  "type": "pikmin_companions_mod:cave_arena",
+  "config": {
+    "state": { "Name": "minecraft:packed_ice" }
+  }
+}

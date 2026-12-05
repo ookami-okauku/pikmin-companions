@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#pikmin_companions_mod:has_pellet_posy",
+  "features": "pikmin_companions_mod:pellet_posy",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,9 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "pikmin_companions_mod:item/onion_base",
+		"layer1": "pikmin_companions_mod:item/onion_bulb_0",
+		"layer2": "pikmin_companions_mod:item/onion_bulb_1",
+		"layer3": "pikmin_companions_mod:item/onion_bulb_2"
+	}
+}

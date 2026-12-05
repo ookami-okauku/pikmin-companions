@@ -1,0 +1,121 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.fire_geyser.idle": {
+			"loop": true,
+			"animation_length": 0.6,
+			"bones": {
+				"flame": {
+					"scale": {
+						"0.0": {
+							"vector": [0.9, 0.85, 0.9]
+						},
+						"0.3": {
+							"vector": [1, 1, 1]
+						},
+						"0.6": {
+							"vector": [0.9, 0.85, 0.9]
+						}
+					}
+				},
+				"flame_left": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 8]
+						},
+						"0.3": {
+							"vector": [0, 0, 22]
+						},
+						"0.6": {
+							"vector": [0, 0, 8]
+						}
+					}
+				},
+				"flame_right": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, -18]
+						},
+						"0.3": {
+							"vector": [0, 0, -6]
+						},
+						"0.6": {
+							"vector": [0, 0, -18]
+						}
+					}
+				}
+			}
+		},
+		"animation.fire_geyser.damage": {
+			"animation_length": 0.3,
+			"bones": {
+				"vent": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.1": {
+							"vector": [0, 0, 5]
+						},
+						"0.2": {
+							"vector": [0, 0, -5]
+						},
+						"0.3": {
+							"vector": [0, 0, 0]
+						}
+					}
+				}
+			}
+		},
+		"animation.fire_geyser.destroy": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 1,
+			"bones": {
+				"flame": {
+					"scale": {
+						"0.0": {
+							"vector": [1, 1, 1]
+						},
+						"0.3": {
+							"vector": [0, 0, 0]
+						}
+					}
+				},
+				"vent": {
+					"position": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.5": {
+							"vector": [0, -2, 0]
+						},
+						"1.0": {
+							"vector": [0, -5, 0]
+						}
+					},
+					"scale": {
+						"0.0": {
+							"vector": [1, 1, 1]
+						},
+						"1.0": {
+							"vector": [0, 0, 0]
+						}
+					}
+				},
+				"base": {
+					"scale": {
+						"0.0": {
+							"vector": [1, 1, 1]
+						},
+						"0.6": {
+							"vector": [1, 1, 1]
+						},
+						"1.0": {
+							"vector": [0, 0, 0]
+						}
+					}
+				}
+			}
+		}
+	}
+}

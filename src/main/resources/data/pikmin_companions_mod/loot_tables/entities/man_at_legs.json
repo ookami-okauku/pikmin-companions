@@ -1,0 +1,74 @@
+{
+	"type": "minecraft:entity",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "pikmin_companions_mod:man_at_legs_emblem"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:iron_ingot",
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": { "type": "minecraft:uniform", "min": 8, "max": 16 }
+						}
+					]
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:copper_ingot",
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": { "type": "minecraft:uniform", "min": 8, "max": 16 }
+						}
+					]
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:redstone",
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": { "type": "minecraft:uniform", "min": 8, "max": 16 }
+						}
+					]
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "pikmin_companions_mod:raw_material",
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": { "type": "minecraft:uniform", "min": 20, "max": 40 }
+						}
+					]
+				}
+			]
+		}
+	]
+}

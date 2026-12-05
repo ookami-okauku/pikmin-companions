@@ -1,0 +1,10 @@
+{
+  "feature": "pikmin_companions_mod:deco/ice_cave_ice",
+  "placement": [
+    { "type": "minecraft:count", "count": 3 },
+    { "type": "minecraft:in_square" },
+    { "type": "minecraft:height_range", "height": { "type": "minecraft:uniform", "min_inclusive": { "absolute": 6 }, "max_inclusive": { "absolute": 50 } } },
+    { "type": "pikmin_companions_mod:not_in_cave_arena", "margin": 12 },
+    { "type": "minecraft:biome" }
+  ]
+}

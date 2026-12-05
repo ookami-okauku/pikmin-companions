@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:river",
+    "minecraft:beach",
+    "minecraft:swamp",
+    "minecraft:mangrove_swamp",
+    "minecraft:stony_shore"
+  ]
+}

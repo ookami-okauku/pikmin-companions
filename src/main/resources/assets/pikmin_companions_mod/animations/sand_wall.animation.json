@@ -1,0 +1,195 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.sand_wall.idle": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "bottom": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "middle": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "top": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "animation.sand_wall.stage_2": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "bottom": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "middle": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "top": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.sand_wall.stage_1": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "bottom": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "middle": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "top": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.sand_wall.damage": {
+      "animation_length": 0.3,
+      "bones": {
+        "root": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.075": [
+              0.35,
+              0,
+              0
+            ],
+            "0.15": [
+              -0.35,
+              0,
+              0
+            ],
+            "0.225": [
+              0.2,
+              0,
+              0
+            ],
+            "0.3": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.sand_wall.collapse_top": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 0.5,
+      "bones": {
+        "top": {
+          "scale": {
+            "0.0": [
+              1,
+              1,
+              1
+            ],
+            "0.2": [
+              1,
+              0.7,
+              1
+            ],
+            "0.5": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.sand_wall.collapse_middle": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 0.5,
+      "bones": {
+        "middle": {
+          "scale": {
+            "0.0": [
+              1,
+              1,
+              1
+            ],
+            "0.2": [
+              1,
+              0.7,
+              1
+            ],
+            "0.5": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.sand_wall.collapse_bottom": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 0.5,
+      "bones": {
+        "bottom": {
+          "scale": {
+            "0.0": [
+              1,
+              1,
+              1
+            ],
+            "0.2": [
+              1,
+              0.7,
+              1
+            ],
+            "0.5": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

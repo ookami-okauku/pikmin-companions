@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#pikmin_companions_mod:has_flarlic",
+  "features": "pikmin_companions_mod:flarlic",
+  "step": "vegetal_decoration"
+}

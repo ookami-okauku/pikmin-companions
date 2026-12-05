@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "pikmin_companions_mod:wild_onion_white",
+  "step": "vegetal_decoration"
+}

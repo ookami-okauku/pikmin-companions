@@ -1,0 +1,140 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.flarlic",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 5,
+				"visible_bounds_height": 4.5,
+				"visible_bounds_offset": [0, 1.75, 0]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [0, -34, 0]
+				},
+				{
+					"name": "sprout",
+					"parent": "root",
+					"pivot": [0, -34, 0],
+					"cubes": [
+						{"origin": [-3.5, 13, -3.5], "size": [7, 2, 7], "uv": [56, 0]},
+						{"origin": [-2.5, 15, -2.5], "size": [5, 1, 5], "uv": [66, 15]}
+					]
+				},
+				{
+					"name": "bone",
+					"parent": "sprout",
+					"pivot": [-3.25, 14.25, 0],
+					"cubes": [
+						{"origin": [-8.25, 13.75, -2.5], "size": [5, 1, 5], "pivot": [-3.25, 14.25, 0], "rotation": [0, 0, -15], "uv": [66, 21]}
+					]
+				},
+				{
+					"name": "bone2",
+					"parent": "sprout",
+					"pivot": [0, 14.25, -3.25],
+					"cubes": [
+						{"origin": [-2.5, 13.75, -8.25], "size": [5, 1, 5], "pivot": [0, 14.25, -3.25], "rotation": [15, 0, 0], "uv": [66, 21]}
+					]
+				},
+				{
+					"name": "bone3",
+					"parent": "sprout",
+					"pivot": [3.25, 14.25, 0],
+					"cubes": [
+						{"origin": [3.25, 13.75, -2.5], "size": [5, 1, 5], "pivot": [3.25, 14.25, 0], "rotation": [0, 0, 15], "uv": [66, 21]}
+					]
+				},
+				{
+					"name": "bone4",
+					"parent": "sprout",
+					"pivot": [0, 14.25, 3.25],
+					"cubes": [
+						{"origin": [-2.5, 13.75, 3.25], "size": [5, 1, 5], "pivot": [0, 14.25, 3.25], "rotation": [-15, 0, 0], "uv": [66, 21]}
+					]
+				},
+				{
+					"name": "bud",
+					"parent": "root",
+					"pivot": [0, -2, 0],
+					"cubes": [
+						{"origin": [-2.5, 12, -2.5], "size": [5, 1, 5], "uv": [62, 62]},
+						{"origin": [-3, 0, -3], "size": [6, 12, 6], "uv": [0, 15]}
+					]
+				},
+				{
+					"name": "leg",
+					"parent": "root",
+					"pivot": [0, -34, 0]
+				},
+				{
+					"name": "band_0",
+					"parent": "root",
+					"pivot": [0, -34, 0],
+					"cubes": [
+						{"origin": [3, 0, -8], "size": [5, 12, 5], "uv": [46, 15]}
+					]
+				},
+				{
+					"name": "band_1",
+					"parent": "root",
+					"pivot": [0, -34, 0],
+					"cubes": [
+						{"origin": [-3, 0, -8], "size": [6, 12, 5], "uv": [44, 33]}
+					]
+				},
+				{
+					"name": "band_2",
+					"parent": "root",
+					"pivot": [0, -34, 0],
+					"cubes": [
+						{"origin": [-8, 0, -8], "size": [5, 12, 5], "uv": [22, 50]}
+					]
+				},
+				{
+					"name": "band_3",
+					"parent": "root",
+					"pivot": [0, -34, 0],
+					"cubes": [
+						{"origin": [-8, 0, -3], "size": [5, 12, 6], "uv": [0, 33]}
+					]
+				},
+				{
+					"name": "band_4",
+					"parent": "root",
+					"pivot": [0, -34, 0],
+					"cubes": [
+						{"origin": [-8, 0, 3], "size": [5, 12, 5], "uv": [42, 50]}
+					]
+				},
+				{
+					"name": "band_5",
+					"parent": "root",
+					"pivot": [0, -34, 0],
+					"cubes": [
+						{"origin": [-3, 0, 3], "size": [6, 12, 5], "uv": [22, 33]}
+					]
+				},
+				{
+					"name": "band_6",
+					"parent": "root",
+					"pivot": [0, -34, 0],
+					"cubes": [
+						{"origin": [3, 0, 3], "size": [5, 12, 5], "uv": [0, 51]}
+					]
+				},
+				{
+					"name": "band_7",
+					"parent": "root",
+					"pivot": [0, -34, 0],
+					"cubes": [
+						{"origin": [3, 0, -3], "size": [5, 12, 6], "uv": [24, 15]}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "size": 2,
+    "discard_chance_on_air_exposure": 0.0,
+    "targets": [
+      { "target": { "predicate_type": "minecraft:block_match", "block": "minecraft:prismarine" }, "state": { "Name": "minecraft:sea_lantern" } },
+      { "target": { "predicate_type": "minecraft:block_match", "block": "minecraft:stone" }, "state": { "Name": "minecraft:sea_lantern" } }
+    ]
+  }
+}

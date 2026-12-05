@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#pikmin_companions_mod:has_wild_onion_red",
+    "#pikmin_companions_mod:has_wild_onion_yellow",
+    "#pikmin_companions_mod:has_wild_onion_blue",
+    "#pikmin_companions_mod:has_wild_onion_rock",
+    "#pikmin_companions_mod:has_wild_onion_wing",
+    "#pikmin_companions_mod:has_wild_onion_ice"
+  ]
+}

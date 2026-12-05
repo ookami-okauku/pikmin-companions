@@ -1,0 +1,12 @@
+{
+	"parent": "minecraft:item/generated",
+	"loader": "forge:item_layers",
+	"textures": {
+		"layer0": "pikmin_companions_mod:item/glow_pellets"
+	},
+	"forge_data": {
+		"layers": {
+			"0": { "block_light": 15, "sky_light": 15 }
+		}
+	}
+}

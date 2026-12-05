@@ -1,0 +1,7 @@
+{
+	"variants": {
+		"part=base":   { "model": "pikmin_companions_mod:block/onion" },
+		"part=middle": { "model": "pikmin_companions_mod:block/onion" },
+		"part=top":    { "model": "pikmin_companions_mod:block/onion" }
+	}
+}

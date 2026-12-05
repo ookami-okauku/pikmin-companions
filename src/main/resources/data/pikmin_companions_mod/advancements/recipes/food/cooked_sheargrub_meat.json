@@ -1,0 +1,29 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sheargrub_meat": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["pikmin_companions_mod:sheargrub_meat"] }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "pikmin_companions_mod:cooked_sheargrub_meat_from_smelting"
+      }
+    }
+  },
+  "requirements": [
+    ["has_the_recipe", "has_sheargrub_meat"]
+  ],
+  "rewards": {
+    "recipes": [
+      "pikmin_companions_mod:cooked_sheargrub_meat_from_smelting",
+      "pikmin_companions_mod:cooked_sheargrub_meat_from_smoking",
+      "pikmin_companions_mod:cooked_sheargrub_meat_from_campfire_cooking"
+    ]
+  }
+}

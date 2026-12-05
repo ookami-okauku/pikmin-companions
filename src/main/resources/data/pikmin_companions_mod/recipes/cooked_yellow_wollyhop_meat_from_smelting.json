@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": { "item": "pikmin_companions_mod:yellow_wollyhop_meat" },
+  "result": "pikmin_companions_mod:cooked_yellow_wollyhop_meat",
+  "experience": 0.35,
+  "cookingtime": 200
+}

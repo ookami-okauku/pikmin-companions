@@ -1,0 +1,6 @@
+{
+	"variants": {
+		"lit=true": { "model": "pikmin_companions_mod:block/lumiknoll" },
+		"lit=false": { "model": "pikmin_companions_mod:block/lumiknoll_day" }
+	}
+}

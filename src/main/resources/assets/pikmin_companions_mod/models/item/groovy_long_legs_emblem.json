@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "pikmin_companions_mod:item/groovy_long_legs_emblem"
+	}
+}

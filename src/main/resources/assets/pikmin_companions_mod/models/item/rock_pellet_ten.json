@@ -1,0 +1,7 @@
+{
+	"parent": "item/generated",
+	"textures": {
+		"layer0": "pikmin_companions_mod:item/pellet",
+		"layer1": "pikmin_companions_mod:item/pellet_ten_number"
+	}
+}

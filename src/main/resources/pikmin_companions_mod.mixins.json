@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.pikmin.companions.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "pikmin_companions_mod.refmap.json",
+  "mixins": [
+    "InventoryMenuMixin",
+    "PlayerMixin",
+    "BlockEntityTypeMixin",
+    "CrossCollisionBlockMixin",
+    "FenceGateBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "has_precipitation": false,
+  "temperature": 2.0,
+  "downfall": 0.0,
+  "effects": {
+    "fog_color": 3344392,
+    "sky_color": 0,
+    "water_color": 4445678,
+    "water_fog_color": 270131,
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    }
+  },
+  "spawners": {
+    "monster": [
+      { "type": "pikmin_companions_mod:bulborb", "weight": 40, "minCount": 1, "maxCount": 2 },
+      { "type": "pikmin_companions_mod:orange_bulborb", "weight": 20, "minCount": 1, "maxCount": 2 },
+      { "type": "pikmin_companions_mod:yellow_wollyhop", "weight": 20, "minCount": 1, "maxCount": 1 },
+      { "type": "pikmin_companions_mod:sheargrub_female", "weight": 100, "minCount": 1, "maxCount": 5 }
+    ],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    ["pikmin_companions_mod:cave_boundary"], [], ["pikmin_companions_mod:cave_arena/lava_cave"], [], [], [],
+    ["pikmin_companions_mod:ore/lava_cave_gold", "pikmin_companions_mod:ore/lava_cave_redstone", "pikmin_companions_mod:ore/lava_cave_copper", "pikmin_companions_mod:ore/lava_cave_diamond", "pikmin_companions_mod:deco/lava_cave_magma"],
+    ["pikmin_companions_mod:deco/glow_lichen"],
+    ["pikmin_companions_mod:deco/lava_cave_lavafall"],
+    ["pikmin_companions_mod:deco/lava_cave_fire"],
+    []
+  ]
+}

@@ -1,0 +1,44 @@
+{
+	"type": "minecraft:entity",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "pikmin_companions_mod:empress_emblem"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "pikmin_companions_mod:empress_essence",
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": { "type": "minecraft:uniform", "min": 2, "max": 4 }
+						}
+					]
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "pikmin_companions_mod:empress_bulblax_corpse",
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": { "type": "minecraft:uniform", "min": 20, "max": 40 }
+						}
+					]
+				}
+			]
+		}
+	]
+}

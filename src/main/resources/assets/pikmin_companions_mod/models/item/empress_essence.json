@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "pikmin_companions_mod:item/empress_essence"
+	}
+}

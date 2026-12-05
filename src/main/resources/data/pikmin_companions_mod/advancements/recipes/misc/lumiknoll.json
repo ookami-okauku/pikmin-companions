@@ -1,0 +1,25 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_glow_pellets": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["pikmin_companions_mod:glow_pellets"] }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "pikmin_companions_mod:lumiknoll"
+      }
+    }
+  },
+  "requirements": [
+    ["has_the_recipe", "has_glow_pellets"]
+  ],
+  "rewards": {
+    "recipes": ["pikmin_companions_mod:lumiknoll"]
+  }
+}

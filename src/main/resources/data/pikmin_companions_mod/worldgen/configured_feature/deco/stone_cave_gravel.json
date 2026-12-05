@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "size": 20,
+    "discard_chance_on_air_exposure": 0.0,
+    "targets": [
+      { "target": { "predicate_type": "minecraft:block_match", "block": "minecraft:stone" }, "state": { "Name": "minecraft:gravel" } },
+      { "target": { "predicate_type": "minecraft:block_match", "block": "minecraft:andesite" }, "state": { "Name": "minecraft:gravel" } },
+      { "target": { "predicate_type": "minecraft:block_match", "block": "minecraft:diorite" }, "state": { "Name": "minecraft:gravel" } },
+      { "target": { "predicate_type": "minecraft:block_match", "block": "minecraft:granite" }, "state": { "Name": "minecraft:gravel" } },
+      { "target": { "predicate_type": "minecraft:block_match", "block": "minecraft:cobblestone" }, "state": { "Name": "minecraft:gravel" } }
+    ]
+  }
+}

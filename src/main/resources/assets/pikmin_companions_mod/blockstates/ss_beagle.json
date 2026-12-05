@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "part=lower": {
+      "model": "pikmin_companions_mod:block/ss_beagle"
+    },
+    "part=middle": {
+      "model": "pikmin_companions_mod:block/ss_beagle"
+    },
+    "part=upper": {
+      "model": "pikmin_companions_mod:block/ss_beagle"
+    }
+  }
+}

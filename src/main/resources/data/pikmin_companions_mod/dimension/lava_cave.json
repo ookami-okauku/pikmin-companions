@@ -1,0 +1,11 @@
+{
+  "type": "pikmin_companions_mod:cave",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "pikmin_companions_mod:lava_cave",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "pikmin_companions_mod:lava_cave"
+    }
+  }
+}
