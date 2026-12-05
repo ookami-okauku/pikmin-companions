@@ -25,7 +25,7 @@ displayName="Pikmin Companions Mod" #mandatory
 # A URL for the "homepage" for this mod, displayed in the mod UI
 #displayURL="https://change.me.to.your.mods.homepage.example.invalid/" #optional
 # A file name (in the root of the mod JAR) containing a logo for display
-#logoFile="examplemod.png" #optional
+logoFile="pikmin_companions_logo.png"
 # A text field displayed in the mod UI
 credits="Some models/textures are based on or modified from Cube Two's Pikmin by Cube Two Studios. Sound effects are original. Pikmin is a trademark of Nintendo; this is an unofficial fan work, not affiliated with Nintendo or Cube Two Studios." #optional
 # A text field displayed in the mod UI

@@ -46,8 +46,21 @@ public class ValveBoxFeature extends Feature<NoneFeatureConfiguration> {
             }
         }
         ValveBoxBlock.placeWhole(level, main, false);
+        clearPartBlockEntityMarks(level, main);
         replacePowderSnow(level, main);
         return true;
+    }
+
+    // 世界を作るとき、マイクラは「中身(ブロックエンティティ)を持つブロック」のマスすべてに、仮の中身の印(DUMMY)をつける。
+    // 中身を持つのは MAIN だけなので、のこりの3マスの印を消す
+    // (消さないと、チャンクを読みこむときに「Tried to load a block entity ... but failed」の注意が出ていた)
+    private static void clearPartBlockEntityMarks(WorldGenLevel level, BlockPos main) {
+        for (ValveBoxPart part : ValveBoxPart.values()) {
+            if (part != ValveBoxPart.MAIN) {
+                BlockPos p = main.offset(part.dx, 0, part.dz);
+                level.getChunk(p).removeBlockEntity(p);
+            }
+        }
     }
 
     // ボックスの下と、まわりの粉雪を、雪ブロックにする(プレイヤー・ピクミン・オッチンが、はまらないように)
