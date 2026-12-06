@@ -70,7 +70,10 @@ public class PikminWhistleItem extends Item {
             if (dismiss) {
                 dismissAll(player, pikmins, oatchiCount);
             } else {
-                callAll(player, pikmins, oatchiCount);
+                // 持ち物にヒッコヌキ笛があれば、範囲の中の芽(と埋まった岩ピクミン)も引っこ抜く(ユーザーの指定)
+                int plucked = level instanceof ServerLevel serverLevel
+                        ? PluckingWhistleItem.pluckAround(serverLevel, player, range) : 0;
+                callAll(player, pikmins, oatchiCount, plucked);
             }
         }
 
@@ -80,7 +83,8 @@ public class PikminWhistleItem extends Item {
     }
 
     // 呼び戻し
-    private void callAll(Player player, List<PikminEntity> pikmins, int oatchiCount) {
+    // plucked: ヒッコヌキ笛で引っこ抜く芽の数(メッセージに足す)
+    private void callAll(Player player, List<PikminEntity> pikmins, int oatchiCount, int plucked) {
         int count = 0;
         int dancing = 0;
         for (PikminEntity pikmin : pikmins) {
@@ -96,11 +100,21 @@ public class PikminWhistleItem extends Item {
             count++;
         }
 
-        if (count == 0 && oatchiCount == 0 && dancing > 0) {
-            return;   // 興奮状態のピクミンしかいない: メッセージを出さない(ユーザーの指定)
+        Component pluckMessage = plucked > 0 ? PikminText.msg("plucking_whistle_count", plucked) : null;
+        if (count == 0 && oatchiCount == 0) {
+            if (pluckMessage != null) {
+                player.displayClientMessage(pluckMessage, true);   // 芽を引っこ抜いただけ
+                return;
+            }
+            if (dancing > 0) {
+                return;   // 興奮状態のピクミンしかいない: メッセージを出さない(ユーザーの指定)
+            }
         }
-        player.displayClientMessage(
-                buildMessage(count, oatchiCount, "whistle_called", "whistle_none"), true);
+        Component message = buildMessage(count, oatchiCount, "whistle_called", "whistle_none");
+        if (pluckMessage != null) {
+            message = message.copy().append("　").append(pluckMessage);
+        }
+        player.displayClientMessage(message, true);
     }
 
     // 解散。連れ歩き中で、飛んでいる最中ではないピクミンだけを、解散状態にする

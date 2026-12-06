@@ -259,6 +259,11 @@ public class PikminSproutEntity extends Entity implements GeoEntity {
 
     // 引き抜く: その育ち具合の、連れ歩きのピクミンになる
     public boolean pluck(Player player) {
+        return this.pluck(player, true);
+    }
+
+    // playSound が false なら、引き抜く音を鳴らさない(ヒッコヌキ笛でまとめて抜くとき、音は笛の側でまとめて鳴らす)
+    public boolean pluck(Player player, boolean playSound) {
         if (!this.isPlanted() || !(this.level() instanceof ServerLevel level) || !this.isAlive()) {
             return false;
         }
@@ -281,8 +286,10 @@ public class PikminSproutEntity extends Entity implements GeoEntity {
             level.sendParticles(new BlockParticleOption(ParticleTypes.BLOCK, ground),
                     this.getX(), this.getY(), this.getZ(), 10, 0.15D, 0.05D, 0.15D, 0.08D);
         }
-        level.playSound(null, this.getX(), this.getY(), this.getZ(), PikminSprouts.PLUCK.get(),
-                SoundSource.NEUTRAL, 1.0F, 0.9F + level.random.nextFloat() * 0.2F);
+        if (playSound) {
+            level.playSound(null, this.getX(), this.getY(), this.getZ(), PikminSprouts.PLUCK.get(),
+                    SoundSource.NEUTRAL, 1.0F, 0.9F + level.random.nextFloat() * 0.2F);
+        }
         this.discard();
         return true;
     }

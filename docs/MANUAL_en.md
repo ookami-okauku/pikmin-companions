@@ -217,7 +217,7 @@ Craft the **S.S. Beagle** with 8 iron ingots around a block of redstone.
 | Home Stake | 30 |
 | Leveling, Farm, Pasture, Lumber and Storage Stakes | 40 |
 | Dodge Whistle, Lock-On Lens, Homesick Signal, Idlers' Alert | 80 |
-| Power Whistle | 120 |
+| Power Whistle, Plucking Whistle | 120 |
 
 Hold a boss **Emblem** and right-click the S.S. Beagle to unlock new trades (see chapter 11).
 
@@ -234,6 +234,7 @@ Hold a boss **Emblem** and right-click the S.S. Beagle to unlock new trades (see
 | Homesick Signal | Sends all your Pikmin back to their Onion |
 | Dodge Whistle | Nearby players, Pikmin and Oatchi jump away, opposite to the way you face |
 | Power Whistle | Keep it in your inventory to widen your whistles' range. Right-click to switch 20 → 30 → 40 blocks |
+| Plucking Whistle | Keep it in your inventory: calling with the Pikmin Whistle also plucks all of your sprouts (and buried Rock Pikmin) in range at once |
 | Lock-On Lens | Keep it in your inventory and thrown Pikmin and Charge Horn charges aim at the enemy near your reticle |
 | Bomb Rock | Explodes 3 seconds after you throw it. It also hurts you and your Pikmin. Breaks the stone walls in caves |
 | Treasure Gauge | Keep it in your inventory. The gauge at the top right glows as you get closer to the ore, Wild Onion or Flarlic you chose |
@@ -241,7 +242,7 @@ Hold a boss **Emblem** and right-click the S.S. Beagle to unlock new trades (see
 | Headlamp | Wear it on your head to light up your surroundings |
 | Fire Guard | Right-click a campfire to put a wire guard on it. Pikmin won't burn on it |
 
-The Lock-On Lens, Power Whistle and Treasure Gauge also work in the **accessory slots** in your inventory (the three slots next to your player model).
+The Lock-On Lens, Power Whistle, Plucking Whistle and Treasure Gauge also work in the **accessory slots** in your inventory (the three slots next to your player model).
 
 ---
 

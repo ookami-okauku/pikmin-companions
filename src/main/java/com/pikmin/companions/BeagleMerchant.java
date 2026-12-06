@@ -134,6 +134,7 @@ public class BeagleMerchant implements Merchant {
         this.add(10, "pikmin_whistle");   // ピクミンホイッスル
         this.add(120, "power_whistle");   // ワイド笛
         this.add(80, "dodge_whistle");    // カイヒ笛
+        this.add(120, "plucking_whistle");   // ヒッコヌキ笛(ユーザーの指定: シザイ120個。240個は取引の枠に入らないので変えた)
         this.add(10, "pikmin_hand");      // ピクミンハンド
         this.add(80, "lock_on_lens");     // ロックオンレンズ
         this.add(20, "charging_horn");    // トツゲキ笛

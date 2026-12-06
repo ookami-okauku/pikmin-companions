@@ -79,7 +79,13 @@ public class YellowWollyhopEntity extends Monster implements GeoEntity {
     private static final float TURN_DEGREES_PER_ANIM = 40.0F;  // 方向転換のアニメ1回(0.8秒)で向きを変える角度(度。ユーザーの指定で20から40に)
     private static final float TURN_SPEED = TURN_DEGREES_PER_ANIM / 16.0F;   // 1tick ぶん(turn のアニメ1回 = 16tick)
     private static final float WALK_TURN_START_ANGLE = 10.0F;  // 歩く向きがこの角度よりずれたら、止まって方向転換する(度。ユーザーの指定: 方向転換と移動を一緒にしない)
-    private static final float WALK_TURN_DONE_ANGLE = 2.0F;    // 歩くための方向転換は、ここまで向いたら終わる(度)
+    private static final float WALK_TURN_DONE_ANGLE = 2.0F;
+    // ★跳ねて歩く(ユーザーの指定: 跳ねていないのに進んでいた)。歩くアニメ1回 = 一跳ね(0.9秒)ごとに区切り、
+    // 体が浮いている間(アニメの root が上がっている 0.05〜0.75秒)だけ前へ進む。しゃがむ・着地の間は止まる
+    private static final int HOP_PERIOD = 18;                 // 一跳ねの長さ(tick。歩くアニメ walk の長さ 0.9秒)
+    private static final int HOP_AIR_START = 1;               // この tick から進む
+    private static final int HOP_AIR_END = 15;                // この tick まで進む(着地 0.76秒)
+    private static final float HOP_AIR_SPEED_MULT = 18.0F / 15.0F;   // 進む間だけ少し速くして、平均の速さを前と同じにする    // 歩くための方向転換は、ここまで向いたら終わる(度)
     private static final float JUMP_FACE_SPEED = 9.0F;        // ジャンプのしゃがみ(止まっている間)に、着地点へ向く速さ(度/tick)。飛んでいる間は向きを変えない
     private static final float TURN_DONE_ANGLE = 10.0F;       // この角度まで向いたら跳ぶ(度)
     private static final int TURN_MAX_TICKS = 160;            // 向きを変える最大の時間(tick。8秒 = 約200度)
@@ -111,10 +117,8 @@ public class YellowWollyhopEntity extends Monster implements GeoEntity {
     private static final float VOICE_VOLUME = 1.0F;           // 鳴き声・じたばた・ダメージ・倒される
     private static final float HOP_VOLUME = 0.6F;             // 跳ねる足音
     private static final float SHAKE_VOLUME = 1.0F;           // 振り払い
-    private static final int HOP_SOUND_PERIOD = 18;           // 歩くアニメ1回(0.9秒)
-    private static final int HOP_SOUND_TICK = 15;             // その中で足音を鳴らす(着地 0.76秒)
+    private static final int HOP_SOUND_TICK = 15;             // 一跳ねの中で足音を鳴らす(着地 0.76秒)
     private static final int HURT_SOUND_COOLDOWN = 20;        // ダメージの声は1秒に1回まで(ピクミンが殴るたびに鳴らないように)
-    private int hopSoundTicks = 0;
     private int hurtSoundCooldown = 0;
 
     // 画面側へ送る、いまの動き
@@ -122,6 +126,10 @@ public class YellowWollyhopEntity extends Monster implements GeoEntity {
 
     private static final EntityDataAccessor<Integer> ACTION =
             SynchedEntityData.defineId(YellowWollyhopEntity.class, EntityDataSerializers.INT);
+    // 跳ねて歩いている途中か(画面側で歩くアニメを出す。アニメの始まりと一跳ねの始まりがそろう)
+    private static final EntityDataAccessor<Boolean> HOPPING =
+            SynchedEntityData.defineId(YellowWollyhopEntity.class, EntityDataSerializers.BOOLEAN);
+    private int hopTicks = -1;   // 一跳ねの中の時間(-1 = 跳ねていない。サーバー)
 
     private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
     private int actionTicks = 0;
@@ -171,18 +179,68 @@ public class YellowWollyhopEntity extends Monster implements GeoEntity {
 
         @Override
         public void tick() {
-            if (this.operation == Operation.MOVE_TO && this.frog.getAction() == Action.NONE) {
+            if (this.frog.getAction() != Action.NONE) {
+                this.frog.stopHopping();
+                super.tick();
+                return;
+            }
+            if (this.operation == Operation.MOVE_TO) {
                 double dx = this.wantedX - this.frog.getX();
                 double dz = this.wantedZ - this.frog.getZ();
                 if (dx * dx + dz * dz > 0.01D
                         && Math.abs(this.frog.angleToPoint(this.wantedX, this.wantedZ)) > WALK_TURN_START_ANGLE) {
                     this.frog.setZza(0.0F);
                     this.frog.setSpeed(0.0F);
+                    this.frog.stopHopping();
                     this.frog.startTurnInPlace(this.wantedX, this.wantedZ);
                     return;
                 }
             }
-            super.tick();
+            this.tickHop();
+        }
+
+        // 一跳ねずつ進む: 浮いている間だけ、ふつうの歩き(super.tick)で進み、ほかの間は止まる
+        private void tickHop() {
+            YellowWollyhopEntity f = this.frog;
+            boolean wantsMove = this.operation == Operation.MOVE_TO;
+            if (f.hopTicks < 0) {
+                if (!wantsMove || !f.onGround()) {
+                    super.tick();
+                    return;
+                }
+                f.hopTicks = 0;
+                f.entityData.set(HOPPING, true);
+            }
+            int phase = f.hopTicks;
+            if (wantsMove && phase >= HOP_AIR_START && phase <= HOP_AIR_END) {
+                super.tick();
+                f.setSpeed(f.getSpeed() * HOP_AIR_SPEED_MULT);
+            } else {
+                f.setSpeed(0.0F);
+                f.setZza(0.0F);
+                if (phase > HOP_AIR_END || phase < HOP_AIR_START) {
+                    // 着地・しゃがみの間は、すべらない
+                    f.setDeltaMovement(0.0D, f.getDeltaMovement().y, 0.0D);
+                }
+            }
+            if (phase == HOP_SOUND_TICK) {
+                f.playSound(WollyhopSounds.HOP.get(), HOP_VOLUME, 0.95F + f.random.nextFloat() * 0.1F);
+            }
+            if (++f.hopTicks >= HOP_PERIOD) {
+                // 一跳ねが終わった: まだ進むなら次の一跳ね、そうでなければ止まる
+                if (wantsMove || this.operation == Operation.MOVE_TO) {
+                    f.hopTicks = 0;
+                } else {
+                    f.stopHopping();
+                }
+            }
+        }
+    }
+
+    private void stopHopping() {
+        this.hopTicks = -1;
+        if (this.entityData.get(HOPPING)) {
+            this.entityData.set(HOPPING, false);
         }
     }
 
@@ -219,6 +277,7 @@ public class YellowWollyhopEntity extends Monster implements GeoEntity {
     protected void defineSynchedData() {
         super.defineSynchedData();
         this.entityData.define(ACTION, Action.NONE.ordinal());
+        this.entityData.define(HOPPING, false);
     }
 
     public Action getAction() {
@@ -269,7 +328,6 @@ public class YellowWollyhopEntity extends Monster implements GeoEntity {
         if (this.hurtSoundCooldown > 0) {
             this.hurtSoundCooldown--;
         }
-        this.tickHopSound();
         switch (this.getAction()) {
             case NONE -> this.tickFree();
             case TURN -> this.tickTurn();
@@ -672,20 +730,7 @@ public class YellowWollyhopEntity extends Monster implements GeoEntity {
 
     // ---- その他 ----
 
-    // 歩いている(跳ねて進んでいる)間、着地ごとに「ぽよん」(歩くアニメの着地に合わせる)
-    private void tickHopSound() {
-        Vec3 v = this.getDeltaMovement();
-        boolean moving = this.getAction() == Action.NONE && this.onGround() && v.x * v.x + v.z * v.z > 1.0E-4D;
-        if (!moving) {
-            this.hopSoundTicks = 0;
-            return;
-        }
-        if (++this.hopSoundTicks % HOP_SOUND_PERIOD == HOP_SOUND_TICK) {
-            this.playSound(WollyhopSounds.HOP.get(), HOP_VOLUME, 0.95F + this.random.nextFloat() * 0.1F);
-        }
-    }
-
-    // ふつうの足音は鳴らさない(跳ねる足音は tickHopSound)
+    // ふつうの足音は鳴らさない(跳ねる足音は FrogMoveControl.tickHop)
     @Override
     protected void playStepSound(BlockPos pos, BlockState state) {
     }
@@ -775,7 +820,7 @@ public class YellowWollyhopEntity extends Monster implements GeoEntity {
             case SHAKE -> state.setAndContinue(SHAKE);
             case TURN, STRUGGLE -> state.setAndContinue(TURN);
             case GROOM -> state.setAndContinue(GROOM);
-            default -> state.setAndContinue(state.isMoving() ? WALK : IDLE);
+            default -> state.setAndContinue(this.entityData.get(HOPPING) ? WALK : IDLE);
         });
         // 待機のアニメで袋が膨らむとき「ゲコッ」(ユーザーの指定。アニメのファイルの sound_effects "croak" で、画面側で鳴らす)
         main.setSoundKeyframeHandler(event -> {

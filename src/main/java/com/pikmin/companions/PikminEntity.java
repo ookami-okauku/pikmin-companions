@@ -1809,6 +1809,11 @@ public abstract class PikminEntity extends PathfinderMob implements GeoEntity, I
 
     // 引っこ抜く(持ち主の右クリック: player = 持ち主 → 連れ歩きに。自動: player = null → 埋めた敵とまた戦う)
     public void popOutOfGround(@Nullable Player player) {
+        this.popOutOfGround(player, true);
+    }
+
+    // playSound が false なら、引っこ抜く音を鳴らさない(ヒッコヌキ笛でまとめて抜くとき、音は笛の側でまとめて鳴らす)
+    public void popOutOfGround(@Nullable Player player, boolean playSound) {
         if (this.level().isClientSide || !this.isBuried()) {
             return;
         }
@@ -1825,8 +1830,10 @@ public abstract class PikminEntity extends PathfinderMob implements GeoEntity, I
                 level.sendParticles(new net.minecraft.core.particles.BlockParticleOption(ParticleTypes.BLOCK, ground),
                         this.getX(), this.getY(), this.getZ(), 10, 0.15D, 0.05D, 0.15D, 0.08D);
             }
-            level.playSound(null, this.getX(), this.getY(), this.getZ(), PikminSprouts.PLUCK.get(),
-                    net.minecraft.sounds.SoundSource.NEUTRAL, 1.0F, 0.9F + level.random.nextFloat() * 0.2F);
+            if (playSound) {
+                level.playSound(null, this.getX(), this.getY(), this.getZ(), PikminSprouts.PLUCK.get(),
+                        net.minecraft.sounds.SoundSource.NEUTRAL, 1.0F, 0.9F + level.random.nextFloat() * 0.2F);
+            }
         }
         if (player != null) {
             this.setFollowing(true);
@@ -2464,6 +2471,24 @@ public abstract class PikminEntity extends PathfinderMob implements GeoEntity, I
     @Override
     public boolean isPushable() {
         return !this.isLatched() && !this.isBuried() && super.isPushable();
+    }
+
+    // プレイヤーとは押し合わない(ユーザーの指定: ブランチマイニングの帰りなど、せまい所でピクミンにじゃまされて、
+    // ブロックを登れないことがあった)。プレイヤーがピクミンを押すとき(push)も、ピクミンがプレイヤーを押すとき(doPush)も、何もしない
+    @Override
+    public void push(net.minecraft.world.entity.Entity other) {
+        if (other instanceof Player) {
+            return;
+        }
+        super.push(other);
+    }
+
+    @Override
+    protected void doPush(net.minecraft.world.entity.Entity other) {
+        if (other instanceof Player) {
+            return;
+        }
+        super.doPush(other);
     }
 
     // くっついている間は、まわりを押さない(たくさんくっついても、圧死しない)

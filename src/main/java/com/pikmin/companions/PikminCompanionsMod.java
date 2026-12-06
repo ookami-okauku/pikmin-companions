@@ -54,6 +54,11 @@ public class PikminCompanionsMod {
             ITEMS.register("dodge_whistle",
                     () -> new DodgeWhistleItem(new Item.Properties().stacksTo(1)));
 
+    // ヒッコヌキ笛(持ち物に入れておくと、ピクミン笛で呼ぶとき、範囲の中の自分の芽と埋まった岩ピクミンも引っこ抜く。ユーザーの指定)
+    public static final RegistryObject<Item> PLUCKING_WHISTLE =
+            ITEMS.register("plucking_whistle",
+                    () -> new PluckingWhistleItem(new Item.Properties().stacksTo(1)));
+
     // ロックオンレンズ(持ち物に入れておくと、ピクミンハンドで投げたピクミンが、レティクルの近くの敵をねらう)
     public static final RegistryObject<Item> LOCK_ON_LENS =
             ITEMS.register("lock_on_lens",
@@ -106,6 +111,7 @@ public class PikminCompanionsMod {
                                 output.accept(PIKMIN_WHISTLE.get());   // ピクミンの笛
                                 output.accept(POWER_WHISTLE.get());   // ワイド笛
                                 output.accept(DODGE_WHISTLE.get());   // カイヒ笛
+                                output.accept(PLUCKING_WHISTLE.get());   // ヒッコヌキ笛
                                 output.accept(PikminOnions.HOMESICK_SIGNAL.get());   // ホームシック笛
                                 output.accept(PikminOnions.CHARGING_HORN.get());   // トツゲキ笛
                                 output.accept(IdlersAlerts.IDLERS_ALERT.get());   // ヒマジン笛
